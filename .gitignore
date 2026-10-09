@@ -7,3 +7,6 @@ __pycache__/
 .env.*
 !.env.example
 .DS_Store
+dashboard/app_backup.py.py
+
+dashboard/app_backup.py.py
