@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InnovateX | SIH26077</title>
+
+    <!-- Leaflet CSS -->
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+    <!-- Main CSS -->
+    <link
+        rel="stylesheet"
+        href="/static/css/style.css"
+    >
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+
+        <div>
+            <h1>🌦️ InnovateX</h1>
+
+            <p>
+                AI-Driven Hyper-Local Early Warning System
+            </p>
+        </div>
+
+        <div class="status">
+            ● SYSTEM ONLINE
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+
+        <!-- =========================
+             MAIN LOCATION
+        ========================== -->
+
+       <section class="location-card">
+    <h2 id="mainLocationName">📍 Hyderabad</h2>
+    <p id="timestamp">Loading latest observation...</p>
+</section>
+
+
+
+        <!-- =========================
+             AI WEATHER RISK
+        ========================== -->
+
+        <section class="risk-card">
+
+            <h2>AI Weather Risk</h2>
+
+            <div
+                class="risk-value"
+                id="riskProbability"
+            >
+                --%
+            </div>
+
+            <div
+                class="risk-level"
+                id="riskLevel"
+            >
+                LOADING
+            </div>
+
+            <p id="warning">
+                Loading AI warning...
+            </p>
+
+        </section>
+        <!-- ================= DASHBOARD SUMMARY ================= -->
+
+<section class="dashboard-summary-card">
+
+    <div class="dashboard-summary-header">
+        <div>
+            <h2>📊 Live Risk Summary</h2>
+            <span id="summaryLocation">Selected Location</span>
+        </div>
+
+        <span class="summary-live-badge">
+            LIVE ANALYSIS
+        </span>
+    </div>
+
+
+    <!-- Risk Counts -->
+
+    <div class="summary-risk-grid">
+
+        <div class="summary-risk-box high">
+            <span>🔴 HIGH RISK</span>
+            <strong id="summaryHighCount">--</strong>
+            <small>Areas</small>
+        </div>
+
+
+        <div class="summary-risk-box moderate">
+            <span>🟠 MODERATE RISK</span>
+            <strong id="summaryModerateCount">--</strong>
+            <small>Areas</small>
+        </div>
+
+
+        <div class="summary-risk-box low">
+            <span>🟢 LOW RISK</span>
+            <strong id="summaryLowCount">--</strong>
+            <small>Areas</small>
+        </div>
+
+
+        <div class="summary-risk-box total">
+            <span>📍 TOTAL AREAS</span>
+            <strong id="summaryTotalCount">--</strong>
+            <small>Monitored</small>
+        </div>
+
+    </div>
+
+
+    <!-- Most Affected Area -->
+
+    <div class="summary-affected-area">
+
+        <div class="summary-affected-header">
+            <h3>⚠️ Most Affected Area</h3>
+
+            <span id="summaryAffectedRisk">
+                --
+            </span>
+        </div>
+
+
+        <div class="summary-affected-content">
+
+            <div>
+                <small>📍 Local Area</small>
+
+                <strong id="summaryAffectedArea">
+                    Loading...
+                </strong>
+            </div>
+
+
+            <div>
+                <small>🤖 AI Risk Probability</small>
+
+                <strong id="summaryAffectedProbability">
+                    --%
+                </strong>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Overall AI Assessment -->
+
+    <div class="summary-ai-assessment">
+
+        <div class="summary-ai-icon" id="summaryAIIcon">
+            🤖
+        </div>
+
+        <div>
+
+            <small>
+                Overall AI Assessment
+            </small>
+
+            <h3 id="summaryAIRisk">
+                Loading...
+            </h3>
+
+            <p id="summaryAIMessage">
+                Analyzing hyper-local weather conditions...
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= END DASHBOARD SUMMARY ================= -->
+        <!-- =========================================================
+         <!-- ================= AI MODEL INTELLIGENCE ================= -->
+
+<section class="ai-model-card">
+
+    <div class="ai-model-header">
+
+        <div>
+            <h2>🤖 AI Model Intelligence</h2>
+
+            <span id="modelLocation">
+                Selected Location
+            </span>
+        </div>
+
+        <span class="model-live-badge">
+            AI ENGINE ACTIVE
+        </span>
+
+    </div>
+
+
+    <!-- Model Statistics -->
+
+    <div class="model-stats-grid">
+
+        <div class="model-stat-box">
+
+            <span>🧠 AI MODEL</span>
+
+            <strong>
+                Random Forest
+            </strong>
+
+            <small>
+                Classification Algorithm
+            </small>
+
+        </div>
+
+
+        <div class="model-stat-box">
+
+            <span>📊 TRAINING DATA</span>
+
+            <strong>
+                744
+            </strong>
+
+            <small>
+                Weather Observations
+            </small>
+
+        </div>
+
+
+        <div class="model-stat-box">
+
+            <span>⚙️ FEATURES</span>
+
+            <strong>
+                26
+            </strong>
+
+            <small>
+                Weather & Temporal
+            </small>
+
+        </div>
+
+
+        <div class="model-stat-box">
+
+            <span>🎯 MODEL ACCURACY</span>
+
+            <strong>
+                98.66%
+            </strong>
+
+            <small>
+                Test Set Accuracy
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <!-- Risk Categories -->
+
+    <div class="model-risk-section">
+
+        <h3>
+            🚦 AI Risk Classification
+        </h3>
+
+        <div class="model-risk-grid">
+
+            <div class="model-risk-item high">
+
+                <span>🔴</span>
+
+                <div>
+                    <strong>HIGH</strong>
+
+                    <small>
+                        Severe weather risk
+                    </small>
+                </div>
+
+            </div>
+
+
+            <div class="model-risk-item moderate">
+
+                <span>🟠</span>
+
+                <div>
+                    <strong>MODERATE</strong>
+
+                    <small>
+                        Monitoring required
+                    </small>
+                </div>
+
+            </div>
+
+
+            <div class="model-risk-item low">
+
+                <span>🟢</span>
+
+                <div>
+                    <strong>LOW</strong>
+
+                    <small>
+                        Stable conditions
+                    </small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Prediction Pipeline -->
+
+    <div class="model-pipeline-section">
+
+        <h3>
+            🔄 AI Prediction Pipeline
+        </h3>
+
+
+        <div class="model-pipeline">
+
+            <div class="model-pipeline-step">
+
+                <div class="pipeline-icon">
+                    🌦️
+                </div>
+
+                <strong>
+                    Live Weather
+                </strong>
+
+                <small>
+                    Current observations
+                </small>
+
+            </div>
+
+
+            <div class="pipeline-arrow">
+                →
+            </div>
+
+
+            <div class="model-pipeline-step">
+
+                <div class="pipeline-icon">
+                    ⚙️
+                </div>
+
+                <strong>
+                    Feature Engineering
+                </strong>
+
+                <small>
+                    26 input features
+                </small>
+
+            </div>
+
+
+            <div class="pipeline-arrow">
+                →
+            </div>
+
+
+            <div class="model-pipeline-step">
+
+                <div class="pipeline-icon">
+                    🧠
+                </div>
+
+                <strong>
+                    Random Forest
+                </strong>
+
+                <small>
+                    AI classification
+                </small>
+
+            </div>
+
+
+            <div class="pipeline-arrow">
+                →
+            </div>
+
+
+            <div class="model-pipeline-step">
+
+                <div class="pipeline-icon">
+                    📈
+                </div>
+
+                <strong>
+                    Risk Probability
+                </strong>
+
+                <small>
+                    AI confidence
+                </small>
+
+            </div>
+
+
+            <div class="pipeline-arrow">
+                →
+            </div>
+
+
+            <div class="model-pipeline-step">
+
+                <div class="pipeline-icon">
+                    🚨
+                </div>
+
+                <strong>
+                    Early Warning
+                </strong>
+
+                <small>
+                    Actionable alert
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Important AI Factors -->
+
+    <div class="model-factors-section">
+
+        <h3>
+            🔍 Important Weather Factors
+        </h3>
+
+        <div class="model-factor-list">
+
+            <div class="model-factor">
+                <span>💧</span>
+                <strong>Humidity</strong>
+            </div>
+
+            <div class="model-factor">
+                <span>🌫️</span>
+                <strong>Vapour Pressure Deficit</strong>
+            </div>
+
+            <div class="model-factor">
+                <span>🌧️</span>
+                <strong>Rainfall</strong>
+            </div>
+
+            <div class="model-factor">
+                <span>💨</span>
+                <strong>Wind</strong>
+            </div>
+
+            <div class="model-factor">
+                <span>🌡️</span>
+                <strong>Temperature</strong>
+            </div>
+
+            <div class="model-factor">
+                <span>📉</span>
+                <strong>Pressure</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= END AI MODEL INTELLIGENCE ================= -->
+    
+
+<section class="ai-explanation-card">
+
+    <div class="ai-explanation-header">
+        <h2>🧠 AI Risk Explanation</h2>
+        <span id="aiExplanationLocation">
+            Current Location
+        </span>
+    </div>
+
+    <div class="ai-risk-summary">
+
+        <div class="ai-risk-level">
+            <span id="aiRiskIcon">🟢</span>
+
+            <div>
+                <small>AI Risk Assessment</small>
+
+                <h3 id="aiRiskLevel">
+                    Loading...
+                </h3>
+            </div>
+        </div>
+
+        <div class="ai-risk-probability">
+            <small>Risk Probability</small>
+
+            <strong id="aiRiskProbability">
+                --%
+            </strong>
+        </div>
+
+    </div>
+
+
+    <!-- AI Explanation Summary -->
+
+    <div class="ai-explanation-summary">
+
+        <h3>Why this risk?</h3>
+
+        <p id="aiExplanationSummary">
+            Waiting for AI assessment...
+        </p>
+
+    </div>
+
+
+    <!-- Risk Factors -->
+
+    <div class="ai-risk-factors">
+
+        <h3>Key Contributing Weather Factors</h3>
+
+        <div id="aiRiskFactors">
+
+            <div class="ai-factor-loading">
+                Loading risk factors...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= EARLY WARNING ALERT ================= -->
+<section class="early-warning-card" id="earlyWarningCard">
+
+    <div class="early-warning-header">
+        <div>
+            <h2>🚨 Early Warning Alert</h2>
+            <span id="warningLocation">Current Location</span>
+        </div>
+
+        <span class="warning-status-badge" id="warningStatusBadge">
+            CHECKING...
+        </span>
+    </div>
+
+    <div class="warning-main">
+
+        <div class="warning-icon" id="warningIcon">
+            ⏳
+        </div>
+
+        <div class="warning-content">
+
+            <small>Current Weather Risk</small>
+
+            <h3 id="warningRiskLevel">
+                Loading...
+            </h3>
+
+            <p id="warningMessage">
+                Checking current weather conditions...
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="warning-details">
+
+        <div class="warning-detail">
+            <span>📊 Risk Probability</span>
+            <strong id="warningProbability">--%</strong>
+        </div>
+
+        <div class="warning-detail">
+            <span>🌡️ Temperature</span>
+            <strong id="warningTemperature">--°C</strong>
+        </div>
+
+        <div class="warning-detail">
+            <span>💧 Humidity</span>
+            <strong id="warningHumidity">--%</strong>
+        </div>
+
+        <div class="warning-detail">
+            <span>🌧️ Rainfall</span>
+            <strong id="warningRainfall">-- mm</strong>
+        </div>
+
+    </div>
+
+    <div class="warning-action">
+
+        <h3>⚠️ Recommended Action</h3>
+
+        <p id="warningAction">
+            Waiting for risk assessment...
+        </p>
+
+    </div>
+
+    <div class="warning-time">
+
+        <span>🕐 Last Assessment:</span>
+
+        <strong id="warningTimestamp">
+            --
+        </strong>
+
+    </div>
+
+</section>
+<!-- ================= END EARLY WARNING ALERT ================= -->
+
+<!-- ================= WEATHER ANALYTICS ================= -->
+<section class="weather-analytics-card">
+
+    <div class="analytics-header">
+        <div>
+            <h2>📊 Weather & Risk Analytics</h2>
+            <span id="analyticsLocation">
+                Selected Location
+            </span>
+        </div>
+
+        <span class="analytics-live-badge">
+            LIVE ANALYSIS
+        </span>
+    </div>
+
+    <!-- ANALYTICS SUMMARY -->
+
+    <div class="analytics-summary">
+
+        <div class="analytics-stat">
+            <span>🌡️ Temperature</span>
+            <strong id="analyticsTemperature">--°C</strong>
+        </div>
+
+        <div class="analytics-stat">
+            <span>💧 Humidity</span>
+            <strong id="analyticsHumidity">--%</strong>
+        </div>
+
+        <div class="analytics-stat">
+            <span>🌧️ Rainfall</span>
+            <strong id="analyticsRainfall">-- mm</strong>
+        </div>
+
+        <div class="analytics-stat">
+            <span>💨 Wind Speed</span>
+            <strong id="analyticsWind">-- km/h</strong>
+        </div>
+
+    </div>
+
+
+    <!-- CHARTS -->
+
+    <div class="analytics-chart-grid">
+
+        <div class="analytics-chart-card">
+
+            <div class="chart-title">
+                <h3>🌡️ Temperature</h3>
+                <span>Recent observations</span>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="temperatureChart"></canvas>
+            </div>
+
+        </div>
+
+
+        <div class="analytics-chart-card">
+
+            <div class="chart-title">
+                <h3>💧 Humidity</h3>
+                <span>Recent observations</span>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="humidityChart"></canvas>
+            </div>
+
+        </div>
+
+
+        <div class="analytics-chart-card">
+
+            <div class="chart-title">
+                <h3>🌧️ Rainfall</h3>
+                <span>Recent observations</span>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="rainfallChart"></canvas>
+            </div>
+
+        </div>
+
+
+        <div class="analytics-chart-card">
+
+            <div class="chart-title">
+                <h3>💨 Wind Speed</h3>
+                <span>Recent observations</span>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="windChart"></canvas>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- RISK TREND -->
+
+    <div class="risk-trend-card">
+
+        <div class="chart-title">
+            <h3>🤖 AI Risk Probability</h3>
+            <span>Current risk assessment</span>
+        </div>
+
+        <div class="risk-probability-display">
+
+            <div class="risk-probability-value">
+                <strong id="analyticsRiskProbability">
+                    --%
+                </strong>
+
+                <span>Current AI Risk Probability</span>
+            </div>
+
+            <div class="risk-probability-bar">
+
+                <div
+                    id="riskProbabilityFill"
+                    class="risk-probability-fill">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= END WEATHER ANALYTICS ================= -->
+<!-- ================= HYPER-LOCAL RISK INTELLIGENCE ================= -->
+<section class="hyperlocal-intelligence-card">
+
+    <div class="hyperlocal-header">
+
+        <div>
+            <h2>📍 Hyper-Local Risk Intelligence</h2>
+
+            <span id="hyperlocalLocation">
+                Selected Location
+            </span>
+        </div>
+
+        <span class="hyperlocal-live-badge">
+            AI MONITORING
+        </span>
+
+    </div>
+
+
+    <!-- RISK COUNTS -->
+
+    <div class="hyperlocal-risk-summary">
+
+        <div class="hyperlocal-risk-box high">
+
+            <span>🔴 HIGH RISK</span>
+
+            <strong id="highRiskCount">
+                --
+            </strong>
+
+            <small>Areas</small>
+
+        </div>
+
+
+        <div class="hyperlocal-risk-box moderate">
+
+            <span>🟠 MODERATE RISK</span>
+
+            <strong id="moderateRiskCount">
+                --
+            </strong>
+
+            <small>Areas</small>
+
+        </div>
+
+
+        <div class="hyperlocal-risk-box low">
+
+            <span>🟢 LOW RISK</span>
+
+            <strong id="lowRiskCount">
+                --
+            </strong>
+
+            <small>Areas</small>
+
+        </div>
+
+    </div>
+
+
+    <!-- MOST AFFECTED AREA -->
+
+    <div class="most-affected-area">
+
+        <div class="affected-header">
+
+            <h3>⚠️ Most Affected Area</h3>
+
+            <span id="affectedRiskBadge">
+                --
+            </span>
+
+        </div>
+
+
+        <div class="affected-content">
+
+            <div class="affected-location">
+
+                <span>📍 Local Area</span>
+
+                <strong id="affectedAreaName">
+                    Loading...
+                </strong>
+
+            </div>
+
+
+            <div class="affected-probability">
+
+                <span>Risk Probability</span>
+
+                <strong id="affectedRiskProbability">
+                    --%
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- AREAS REQUIRING ATTENTION -->
+
+    <div class="attention-areas">
+
+        <div class="attention-header">
+
+            <h3>📢 Areas Requiring Attention</h3>
+
+            <span id="attentionAreaCount">
+                0 areas
+            </span>
+
+        </div>
+
+
+        <div
+            id="attentionAreasList"
+            class="attention-areas-list">
+
+            <div class="attention-loading">
+                Loading local risk information...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= END HYPER-LOCAL RISK INTELLIGENCE ================= -->
+        <!-- =========================
+         <!-- ================= ALERT HISTORY & NOTIFICATIONS ================= -->
+
+<section class="alert-history-card">
+
+    <div class="alert-history-header">
+        <div>
+            <h2>🔔 Alert History & Notifications</h2>
+            <span id="alertHistoryLocation">
+                Selected Location
+            </span>
+        </div>
+
+        <span class="alert-live-badge">
+            LIVE MONITORING
+        </span>
+    </div>
+
+
+    <!-- Alert Summary -->
+
+    <div class="alert-summary">
+
+        <div class="alert-summary-box active">
+            <span>🔴 ACTIVE</span>
+            <strong id="activeAlertCount">0</strong>
+            <small>Alerts</small>
+        </div>
+
+        <div class="alert-summary-box monitoring">
+            <span>🟠 MONITORING</span>
+            <strong id="monitoringAlertCount">0</strong>
+            <small>Alerts</small>
+        </div>
+
+        <div class="alert-summary-box normal">
+            <span>🟢 NORMAL</span>
+            <strong id="normalAlertCount">0</strong>
+            <small>Conditions</small>
+        </div>
+
+    </div>
+
+
+    <!-- Current Alert -->
+
+    <div class="current-alert-box" id="currentAlertBox">
+
+        <div class="current-alert-header">
+
+            <div>
+                <h3>🚨 Current Weather Alert</h3>
+
+                <span id="currentAlertLocation">
+                    Checking location...
+                </span>
+            </div>
+
+            <span id="currentAlertStatus"
+                  class="current-alert-status">
+                CHECKING...
+            </span>
+
+        </div>
+
+
+        <div class="current-alert-content">
+
+            <div class="current-alert-icon"
+                 id="currentAlertIcon">
+                ⏳
+            </div>
+
+            <div class="current-alert-message">
+
+                <small>AI Risk Assessment</small>
+
+                <h3 id="currentAlertRisk">
+                    Loading...
+                </h3>
+
+                <p id="currentAlertMessage">
+                    Checking current weather conditions...
+                </p>
+
+            </div>
+
+            <div class="current-alert-probability">
+
+                <small>Risk Probability</small>
+
+                <strong id="currentAlertProbability">
+                    --%
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="current-alert-time">
+
+            <span>🕐 Assessment Time</span>
+
+            <strong id="currentAlertTimestamp">
+                --
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <!-- Alert History -->
+
+    <div class="alert-history-list-section">
+
+        <div class="alert-list-header">
+
+            <h3>📋 Recent Alert History</h3>
+
+            <span id="alertHistoryCount">
+                0 alerts
+            </span>
+
+        </div>
+
+
+        <div id="alertHistoryList"
+             class="alert-history-list">
+
+            <div class="alert-history-loading">
+                Loading alert history...
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= REAL-TIME ALERT NOTIFICATION ================= -->
+
+<div id="realtimeAlertNotification" class="realtime-alert-notification">
+
+    <div class="realtime-alert-icon" id="realtimeAlertIcon">
+        🚨
+    </div>
+
+    <div class="realtime-alert-content">
+        <strong id="realtimeAlertTitle">
+            Weather Alert
+        </strong>
+
+        <span id="realtimeAlertMessage">
+            Checking current weather conditions...
+        </span>
+    </div>
+
+    <button
+        id="closeRealtimeAlert"
+        class="realtime-alert-close"
+        type="button">
+        ×
+    </button>
+
+</div>
+
+        <section>
+
+            <h2 class="section-title">
+                🌤️ Current Weather Conditions
+            </h2>
+
+
+            <div class="weather-grid">
+
+
+                <!-- Temperature -->
+
+                <div class="weather-card">
+
+                    <span>🌡️</span>
+
+                    <h3>
+                        Temperature
+                    </h3>
+
+                    <strong id="temperature">
+                        --
+                    </strong>
+
+                    <small>
+                        °C
+                    </small>
+
+                </div>
+
+
+
+                <!-- Humidity -->
+
+                <div class="weather-card">
+
+                    <span>💧</span>
+
+                    <h3>
+                        Humidity
+                    </h3>
+
+                    <strong id="humidity">
+                        --
+                    </strong>
+
+                    <small>
+                        %
+                    </small>
+
+                </div>
+
+
+
+                <!-- Rainfall -->
+
+                <div class="weather-card">
+
+                    <span>🌧️</span>
+
+                    <h3>
+                        Rainfall
+                    </h3>
+
+                    <strong id="rainfall">
+                        --
+                    </strong>
+
+                    <small>
+                        mm
+                    </small>
+
+                </div>
+
+
+
+                <!-- Wind Speed -->
+
+                <div class="weather-card">
+
+                    <span>💨</span>
+
+                    <h3>
+                        Wind Speed
+                    </h3>
+
+                    <strong id="windSpeed">
+                        --
+                    </strong>
+
+                    <small>
+                        km/h
+                    </small>
+
+                </div>
+
+
+
+                <!-- Wind Gust -->
+
+                <div class="weather-card">
+
+                    <span>🌪️</span>
+
+                    <h3>
+                        Wind Gust
+                    </h3>
+
+                    <strong id="windGust">
+                        --
+                    </strong>
+
+                    <small>
+                        km/h
+                    </small>
+
+                </div>
+
+
+
+                <!-- Cloud Cover -->
+
+                <div class="weather-card">
+
+                    <span>☁️</span>
+
+                    <h3>
+                        Cloud Cover
+                    </h3>
+
+                    <strong id="cloudCover">
+                        --
+                    </strong>
+
+                    <small>
+                        %
+                    </small>
+
+                </div>
+
+
+
+                <!-- Pressure -->
+
+                <div class="weather-card">
+
+                    <span>📉</span>
+
+                    <h3>
+                        Pressure
+                    </h3>
+
+                    <strong id="pressure">
+                        --
+                    </strong>
+
+                    <small>
+                        hPa
+                    </small>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             HYPER-LOCAL LIVE WEATHER
+        ====================================================== -->
+
+        <section class="hyperlocal-section">
+
+            <div class="section-title">
+
+                <h2>
+                    📍 Hyper-Local Live Weather
+                </h2>
+
+                <p>
+                    Live weather conditions across selected locations
+                    and representative local areas
+                </p>
+
+            </div>
+
+
+
+            <!-- =========================
+                 MAIN LOCATION SELECTOR
+            ========================== -->
+
+            <div class="location-selector-box">
+
+                <label for="mainLocationSelector">
+                    Select Main Location
+                </label>
+
+                <select id="mainLocationSelector">
+
+                    <option value="Hyderabad">
+                        Hyderabad
+                    </option>
+
+                    <option value="Secunderabad">
+                        Secunderabad
+                    </option>
+
+                    <option value="Warangal">
+                        Warangal
+                    </option>
+
+                    <option value="Vijayawada">
+                        Vijayawada
+                    </option>
+
+                    <option value="Visakhapatnam">
+                        Visakhapatnam
+                    </option>
+
+                    <option value="Nizamabad">
+                        Nizamabad
+                    </option>
+
+                    <option value="Karimnagar">
+                        Karimnagar
+                    </option>
+
+                    <option value="Khammam">
+                        Khammam
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- =========================
+                 LOCAL AREA WEATHER CARDS
+            ========================== -->
+
+            <div class="local-weather-section">
+
+                <h3>
+                    📍 Local Areas
+                </h3>
+
+                <div
+                    id="localAreasContainer"
+                    class="local-areas-container"
+                >
+
+                    <p>
+                        Loading local weather...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =========================
+                 HYPER-LOCAL WEATHER MAP
+            ========================== -->
+
+            
+
+
+            </div>
+
+
+
+            <!-- =========================
+                 SELECTED AREA DETAILS
+            ========================== -->
+
+            
+
+        </section>
+
+
+
+        <!-- =====================================================
+             HYPER-LOCAL AI RISK MAP
+        ====================================================== -->
+
+        <section class="risk-map-section">
+
+            <h2>
+                📍 Hyper-Local Risk Map
+            </h2>
+
+            <p class="section-description">
+
+                AI-predicted weather risk across Hyderabad
+
+            </p>
+
+
+            <!-- Existing Leaflet Risk Map -->
+
+            <div
+                id="riskMap"
+                class="risk-map"
+            >
+            </div>
+
+
+
+            <!-- Map Legend -->
+
+            <div class="map-legend">
+
+                <span>
+
+                    <i class="legend-dot low"></i>
+
+                    LOW
+
+                </span>
+
+
+                <span>
+
+                    <i class="legend-dot medium"></i>
+
+                    MODERATE
+
+                </span>
+
+
+                <span>
+
+                    <i class="legend-dot high"></i>
+
+                    HIGH
+
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             HYPER-LOCAL 25 POINT RISK GRID
+        ====================================================== -->
+
+        <section class="grid-section">
+
+            <h2 class="section-title">
+
+                🗺️ Hyper-Local Risk Grid
+
+            </h2>
+
+            <p>
+
+                AI-generated risk across 25 local grid points.
+
+            </p>
+
+
+            <!-- Keep all 25 grid points -->
+
+            <div
+                id="gridContainer"
+                class="grid-container"
+            >
+
+                Loading grid...
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             SYSTEM PIPELINE
+        ====================================================== -->
+
+        <section class="info-card">
+
+            <h2>
+                🤖 How InnovateX Works
+            </h2>
+
+
+            <div class="pipeline">
+
+
+                <div>
+
+                    🌦️
+
+                    <b>
+                        Weather Data
+                    </b>
+
+                </div>
+
+
+                <span>
+                    →
+                </span>
+
+
+                <div>
+
+                    ⚙️
+
+                    <b>
+                        Feature Engineering
+                    </b>
+
+                </div>
+
+
+                <span>
+                    →
+                </span>
+
+
+                <div>
+
+                    🧠
+
+                    <b>
+                        Random Forest AI
+                    </b>
+
+                </div>
+
+
+                <span>
+                    →
+                </span>
+
+
+                <div>
+
+                    📍
+
+                    <b>
+                        Hyper-Local Risk
+                    </b>
+
+                </div>
+
+
+                <span>
+                    →
+                </span>
+
+
+                <div>
+
+                    🚨
+
+                    <b>
+                        Early Warning
+                    </b>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <p>
+
+            SIH26077 |
+            InnovateX |
+            AI-Driven Hyper-Local Weather Nowcasting
+
+        </p>
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         LEAFLET JS
+    ====================================================== -->
+
+    <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script
+    src="/static/js/script.js?v=3">
+</script>
+
+</body>
+
+</html>

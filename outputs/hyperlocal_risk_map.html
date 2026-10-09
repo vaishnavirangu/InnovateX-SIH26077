@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e57cb09ee376567cb638dc7abecc4061 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_e57cb09ee376567cb638dc7abecc4061" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e57cb09ee376567cb638dc7abecc4061 = L.map(
+                "map_e57cb09ee376567cb638dc7abecc4061",
+                {
+                    center: [17.385, 78.4867],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_583bb76f38f00fd08a6837848d475ebd = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_583bb76f38f00fd08a6837848d475ebd.addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+            var circle_marker_4afc4c8a40f20818098e78ee2e70fe93 = L.circleMarker(
+                [17.285, 78.3867],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_933133cbfcdeef209d99314bd8d9d30e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b42e4e9332f489041e03622d5f5f6e02 = $(`<div id="html_b42e4e9332f489041e03622d5f5f6e02" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.2850<br>     Longitude: 78.3867<br>     Risk: MODERATE<br>     Probability: 63.01%     </div>`)[0];
+                popup_933133cbfcdeef209d99314bd8d9d30e.setContent(html_b42e4e9332f489041e03622d5f5f6e02);
+            
+        
+
+        circle_marker_4afc4c8a40f20818098e78ee2e70fe93.bindPopup(popup_933133cbfcdeef209d99314bd8d9d30e)
+        ;
+
+        
+    
+    
+            var circle_marker_133abe6f7beab5233b573290d0a3df5b = L.circleMarker(
+                [17.285, 78.4367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_d8d19faab1ff21d1db222d793b7edd21 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a90229105f2f5cafe0523622e984b532 = $(`<div id="html_a90229105f2f5cafe0523622e984b532" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.2850<br>     Longitude: 78.4367<br>     Risk: HIGH<br>     Probability: 71.76%     </div>`)[0];
+                popup_d8d19faab1ff21d1db222d793b7edd21.setContent(html_a90229105f2f5cafe0523622e984b532);
+            
+        
+
+        circle_marker_133abe6f7beab5233b573290d0a3df5b.bindPopup(popup_d8d19faab1ff21d1db222d793b7edd21)
+        ;
+
+        
+    
+    
+            var circle_marker_b63785f307cee5209605e0dadee090be = L.circleMarker(
+                [17.285, 78.4867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_737038a507a9847288d21664d902a46e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29ed5f645c81fc44696a2da87195bd9d = $(`<div id="html_29ed5f645c81fc44696a2da87195bd9d" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.2850<br>     Longitude: 78.4867<br>     Risk: HIGH<br>     Probability: 80.51%     </div>`)[0];
+                popup_737038a507a9847288d21664d902a46e.setContent(html_29ed5f645c81fc44696a2da87195bd9d);
+            
+        
+
+        circle_marker_b63785f307cee5209605e0dadee090be.bindPopup(popup_737038a507a9847288d21664d902a46e)
+        ;
+
+        
+    
+    
+            var circle_marker_84bfccd164d14f7bd7b044d2237cbe20 = L.circleMarker(
+                [17.285, 78.5367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_5367507ae7ff4340d695d95109b0de2a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_38a1d3d782f815bc8205850e9beb03de = $(`<div id="html_38a1d3d782f815bc8205850e9beb03de" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.2850<br>     Longitude: 78.5367<br>     Risk: HIGH<br>     Probability: 71.76%     </div>`)[0];
+                popup_5367507ae7ff4340d695d95109b0de2a.setContent(html_38a1d3d782f815bc8205850e9beb03de);
+            
+        
+
+        circle_marker_84bfccd164d14f7bd7b044d2237cbe20.bindPopup(popup_5367507ae7ff4340d695d95109b0de2a)
+        ;
+
+        
+    
+    
+            var circle_marker_c5bd9fc5aa9dcd9a586afb4f73c862d8 = L.circleMarker(
+                [17.285, 78.5867],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_70643471a32ed9296b2ffb459042cebc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2778e6dc70c76275950d97208a1e1b69 = $(`<div id="html_2778e6dc70c76275950d97208a1e1b69" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.2850<br>     Longitude: 78.5867<br>     Risk: MODERATE<br>     Probability: 63.01%     </div>`)[0];
+                popup_70643471a32ed9296b2ffb459042cebc.setContent(html_2778e6dc70c76275950d97208a1e1b69);
+            
+        
+
+        circle_marker_c5bd9fc5aa9dcd9a586afb4f73c862d8.bindPopup(popup_70643471a32ed9296b2ffb459042cebc)
+        ;
+
+        
+    
+    
+            var circle_marker_4f2ec9feb3bde49ce402fd6dcc1f9935 = L.circleMarker(
+                [17.335, 78.3867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_3d810ddc2c176737b20f1df2fad88cf1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d636be6ea26f6f03d49eece7599a2511 = $(`<div id="html_d636be6ea26f6f03d49eece7599a2511" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3350<br>     Longitude: 78.3867<br>     Risk: HIGH<br>     Probability: 71.76%     </div>`)[0];
+                popup_3d810ddc2c176737b20f1df2fad88cf1.setContent(html_d636be6ea26f6f03d49eece7599a2511);
+            
+        
+
+        circle_marker_4f2ec9feb3bde49ce402fd6dcc1f9935.bindPopup(popup_3d810ddc2c176737b20f1df2fad88cf1)
+        ;
+
+        
+    
+    
+            var circle_marker_ca85febe91a30f6897bde1d1b41750f6 = L.circleMarker(
+                [17.335, 78.4367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_9d40d7a17e7a671b9201eeb3bbd94929 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d023a7038243358a2d39e1695e405434 = $(`<div id="html_d023a7038243358a2d39e1695e405434" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3350<br>     Longitude: 78.4367<br>     Risk: HIGH<br>     Probability: 80.51%     </div>`)[0];
+                popup_9d40d7a17e7a671b9201eeb3bbd94929.setContent(html_d023a7038243358a2d39e1695e405434);
+            
+        
+
+        circle_marker_ca85febe91a30f6897bde1d1b41750f6.bindPopup(popup_9d40d7a17e7a671b9201eeb3bbd94929)
+        ;
+
+        
+    
+    
+            var circle_marker_c53f3361a077726660c97ee5f07655e6 = L.circleMarker(
+                [17.335, 78.4867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_954ca9e2d7c9199bced5b27fb25ebaee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23b3fb4c70be91d126243800542f3855 = $(`<div id="html_23b3fb4c70be91d126243800542f3855" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3350<br>     Longitude: 78.4867<br>     Risk: HIGH<br>     Probability: 89.26%     </div>`)[0];
+                popup_954ca9e2d7c9199bced5b27fb25ebaee.setContent(html_23b3fb4c70be91d126243800542f3855);
+            
+        
+
+        circle_marker_c53f3361a077726660c97ee5f07655e6.bindPopup(popup_954ca9e2d7c9199bced5b27fb25ebaee)
+        ;
+
+        
+    
+    
+            var circle_marker_3c72921587c3189a1327c9f019dd8fac = L.circleMarker(
+                [17.335, 78.5367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_73484a3fbdb740015520d56fb6d44f69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4253204f1cdb28bdc390be3320a6ed1 = $(`<div id="html_e4253204f1cdb28bdc390be3320a6ed1" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3350<br>     Longitude: 78.5367<br>     Risk: HIGH<br>     Probability: 80.51%     </div>`)[0];
+                popup_73484a3fbdb740015520d56fb6d44f69.setContent(html_e4253204f1cdb28bdc390be3320a6ed1);
+            
+        
+
+        circle_marker_3c72921587c3189a1327c9f019dd8fac.bindPopup(popup_73484a3fbdb740015520d56fb6d44f69)
+        ;
+
+        
+    
+    
+            var circle_marker_49672a540cb6d4f876f147cdf62822f3 = L.circleMarker(
+                [17.335, 78.5867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_425695b8bc534172dd0ced391904ad10 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_02126dfa263d1f6dc46d3ec02c1a0777 = $(`<div id="html_02126dfa263d1f6dc46d3ec02c1a0777" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3350<br>     Longitude: 78.5867<br>     Risk: HIGH<br>     Probability: 71.76%     </div>`)[0];
+                popup_425695b8bc534172dd0ced391904ad10.setContent(html_02126dfa263d1f6dc46d3ec02c1a0777);
+            
+        
+
+        circle_marker_49672a540cb6d4f876f147cdf62822f3.bindPopup(popup_425695b8bc534172dd0ced391904ad10)
+        ;
+
+        
+    
+    
+            var circle_marker_bd71159447695113e8ee43801c90940d = L.circleMarker(
+                [17.385, 78.3867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_8433d6d63ff61c52cfc37daf1100e56d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_477a4fa8838f2509176326d3f7f813dd = $(`<div id="html_477a4fa8838f2509176326d3f7f813dd" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3850<br>     Longitude: 78.3867<br>     Risk: HIGH<br>     Probability: 80.51%     </div>`)[0];
+                popup_8433d6d63ff61c52cfc37daf1100e56d.setContent(html_477a4fa8838f2509176326d3f7f813dd);
+            
+        
+
+        circle_marker_bd71159447695113e8ee43801c90940d.bindPopup(popup_8433d6d63ff61c52cfc37daf1100e56d)
+        ;
+
+        
+    
+    
+            var circle_marker_7355f20d8d68ee918223ec7dd6aa9bf6 = L.circleMarker(
+                [17.385, 78.4367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_2d0f1948633ab7a8f45a624c9b8dc71d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ce93e453c1ac3cc5b72cb0b7e368db5 = $(`<div id="html_2ce93e453c1ac3cc5b72cb0b7e368db5" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3850<br>     Longitude: 78.4367<br>     Risk: HIGH<br>     Probability: 89.26%     </div>`)[0];
+                popup_2d0f1948633ab7a8f45a624c9b8dc71d.setContent(html_2ce93e453c1ac3cc5b72cb0b7e368db5);
+            
+        
+
+        circle_marker_7355f20d8d68ee918223ec7dd6aa9bf6.bindPopup(popup_2d0f1948633ab7a8f45a624c9b8dc71d)
+        ;
+
+        
+    
+    
+            var circle_marker_cff120ce7b1ad2ce6ea98f912a8b77f7 = L.circleMarker(
+                [17.385, 78.4867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_ed24496b6441890892ea6771686e26a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9307ff5c68d70dba60b282d672a14864 = $(`<div id="html_9307ff5c68d70dba60b282d672a14864" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3850<br>     Longitude: 78.4867<br>     Risk: HIGH<br>     Probability: 98.00%     </div>`)[0];
+                popup_ed24496b6441890892ea6771686e26a6.setContent(html_9307ff5c68d70dba60b282d672a14864);
+            
+        
+
+        circle_marker_cff120ce7b1ad2ce6ea98f912a8b77f7.bindPopup(popup_ed24496b6441890892ea6771686e26a6)
+        ;
+
+        
+    
+    
+            var circle_marker_ecc911fc9955421f8d8319c156d94269 = L.circleMarker(
+                [17.385, 78.5367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_f8601fcd21363a21305c2cf91502c9dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0d100bc5861f3a324df296339481c29 = $(`<div id="html_a0d100bc5861f3a324df296339481c29" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3850<br>     Longitude: 78.5367<br>     Risk: HIGH<br>     Probability: 89.26%     </div>`)[0];
+                popup_f8601fcd21363a21305c2cf91502c9dc.setContent(html_a0d100bc5861f3a324df296339481c29);
+            
+        
+
+        circle_marker_ecc911fc9955421f8d8319c156d94269.bindPopup(popup_f8601fcd21363a21305c2cf91502c9dc)
+        ;
+
+        
+    
+    
+            var circle_marker_a19f00ad4685df3880cf9ac4892e4061 = L.circleMarker(
+                [17.385, 78.5867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_0516127485ce8fb6b24901ccbe0b5c15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd2c7336e247ec253969accb781b1b32 = $(`<div id="html_bd2c7336e247ec253969accb781b1b32" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.3850<br>     Longitude: 78.5867<br>     Risk: HIGH<br>     Probability: 80.51%     </div>`)[0];
+                popup_0516127485ce8fb6b24901ccbe0b5c15.setContent(html_bd2c7336e247ec253969accb781b1b32);
+            
+        
+
+        circle_marker_a19f00ad4685df3880cf9ac4892e4061.bindPopup(popup_0516127485ce8fb6b24901ccbe0b5c15)
+        ;
+
+        
+    
+    
+            var circle_marker_ed9cee098d5a664f91abf470168340f7 = L.circleMarker(
+                [17.435000000000002, 78.3867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_0898c208233b5263719ca72173feeae9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c21d366582fc5105e3afbe2b93e9fa3 = $(`<div id="html_9c21d366582fc5105e3afbe2b93e9fa3" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4350<br>     Longitude: 78.3867<br>     Risk: HIGH<br>     Probability: 71.76%     </div>`)[0];
+                popup_0898c208233b5263719ca72173feeae9.setContent(html_9c21d366582fc5105e3afbe2b93e9fa3);
+            
+        
+
+        circle_marker_ed9cee098d5a664f91abf470168340f7.bindPopup(popup_0898c208233b5263719ca72173feeae9)
+        ;
+
+        
+    
+    
+            var circle_marker_918ff1668bc3b44fb56dfd1aead5953c = L.circleMarker(
+                [17.435000000000002, 78.4367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_8c1bad70360ecd553ce6a0906185701d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3cf2627dfa750b0853f601cdc7ffd539 = $(`<div id="html_3cf2627dfa750b0853f601cdc7ffd539" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4350<br>     Longitude: 78.4367<br>     Risk: HIGH<br>     Probability: 80.51%     </div>`)[0];
+                popup_8c1bad70360ecd553ce6a0906185701d.setContent(html_3cf2627dfa750b0853f601cdc7ffd539);
+            
+        
+
+        circle_marker_918ff1668bc3b44fb56dfd1aead5953c.bindPopup(popup_8c1bad70360ecd553ce6a0906185701d)
+        ;
+
+        
+    
+    
+            var circle_marker_141efd8ef8f95710decb9c5e40c0528d = L.circleMarker(
+                [17.435000000000002, 78.4867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_6dd5091d7e5343ebcd255e1a92fe3cf8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36eb9ae963aed363989815378e4ca6c6 = $(`<div id="html_36eb9ae963aed363989815378e4ca6c6" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4350<br>     Longitude: 78.4867<br>     Risk: HIGH<br>     Probability: 89.26%     </div>`)[0];
+                popup_6dd5091d7e5343ebcd255e1a92fe3cf8.setContent(html_36eb9ae963aed363989815378e4ca6c6);
+            
+        
+
+        circle_marker_141efd8ef8f95710decb9c5e40c0528d.bindPopup(popup_6dd5091d7e5343ebcd255e1a92fe3cf8)
+        ;
+
+        
+    
+    
+            var circle_marker_490277209ee04bb5e0dba8c9d20212d9 = L.circleMarker(
+                [17.435000000000002, 78.5367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_b21aaf0f502a6ed047d928440fcf404c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80a7ccccd84d1a7da93b764f00e59205 = $(`<div id="html_80a7ccccd84d1a7da93b764f00e59205" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4350<br>     Longitude: 78.5367<br>     Risk: HIGH<br>     Probability: 80.51%     </div>`)[0];
+                popup_b21aaf0f502a6ed047d928440fcf404c.setContent(html_80a7ccccd84d1a7da93b764f00e59205);
+            
+        
+
+        circle_marker_490277209ee04bb5e0dba8c9d20212d9.bindPopup(popup_b21aaf0f502a6ed047d928440fcf404c)
+        ;
+
+        
+    
+    
+            var circle_marker_b973e288105271d2b2a37c94a1197cb5 = L.circleMarker(
+                [17.435000000000002, 78.5867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_07fc3e88b04836b7e497e1df32e37bf4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07c97b2c972bded4b6f39276edbd2014 = $(`<div id="html_07c97b2c972bded4b6f39276edbd2014" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4350<br>     Longitude: 78.5867<br>     Risk: HIGH<br>     Probability: 71.76%     </div>`)[0];
+                popup_07fc3e88b04836b7e497e1df32e37bf4.setContent(html_07c97b2c972bded4b6f39276edbd2014);
+            
+        
+
+        circle_marker_b973e288105271d2b2a37c94a1197cb5.bindPopup(popup_07fc3e88b04836b7e497e1df32e37bf4)
+        ;
+
+        
+    
+    
+            var circle_marker_f05fed4b4fa7ac8cb321a559ca3890f3 = L.circleMarker(
+                [17.485000000000003, 78.3867],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_3aa1a14b38ef4585c53a1c3f4d05e54d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4d6f707aadcf6583ead9a78c78097a1 = $(`<div id="html_a4d6f707aadcf6583ead9a78c78097a1" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4850<br>     Longitude: 78.3867<br>     Risk: MODERATE<br>     Probability: 63.01%     </div>`)[0];
+                popup_3aa1a14b38ef4585c53a1c3f4d05e54d.setContent(html_a4d6f707aadcf6583ead9a78c78097a1);
+            
+        
+
+        circle_marker_f05fed4b4fa7ac8cb321a559ca3890f3.bindPopup(popup_3aa1a14b38ef4585c53a1c3f4d05e54d)
+        ;
+
+        
+    
+    
+            var circle_marker_f13126f84b42cb1f1ecfa94c5fd8dcdb = L.circleMarker(
+                [17.485000000000003, 78.4367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_6a1ec6be1b2e9a7c5954f0a7ab3ba4a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c918f6b392856b068673bbe440721d3 = $(`<div id="html_2c918f6b392856b068673bbe440721d3" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4850<br>     Longitude: 78.4367<br>     Risk: HIGH<br>     Probability: 71.76%     </div>`)[0];
+                popup_6a1ec6be1b2e9a7c5954f0a7ab3ba4a0.setContent(html_2c918f6b392856b068673bbe440721d3);
+            
+        
+
+        circle_marker_f13126f84b42cb1f1ecfa94c5fd8dcdb.bindPopup(popup_6a1ec6be1b2e9a7c5954f0a7ab3ba4a0)
+        ;
+
+        
+    
+    
+            var circle_marker_3d921061792a777bd9f24689b3f22059 = L.circleMarker(
+                [17.485000000000003, 78.4867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_17621d0d2ca3ea430f9d16703f41b9cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_95a798cc3e275debae3ee1b1dd52e103 = $(`<div id="html_95a798cc3e275debae3ee1b1dd52e103" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4850<br>     Longitude: 78.4867<br>     Risk: HIGH<br>     Probability: 80.51%     </div>`)[0];
+                popup_17621d0d2ca3ea430f9d16703f41b9cf.setContent(html_95a798cc3e275debae3ee1b1dd52e103);
+            
+        
+
+        circle_marker_3d921061792a777bd9f24689b3f22059.bindPopup(popup_17621d0d2ca3ea430f9d16703f41b9cf)
+        ;
+
+        
+    
+    
+            var circle_marker_5c9f63b3d67655710cff986e7c67bb8e = L.circleMarker(
+                [17.485000000000003, 78.5367],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_e4aa2bc99f371690fae2c46402ae98f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_295dc3a4dc13d3383f2ac59cfaef134e = $(`<div id="html_295dc3a4dc13d3383f2ac59cfaef134e" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4850<br>     Longitude: 78.5367<br>     Risk: HIGH<br>     Probability: 71.76%     </div>`)[0];
+                popup_e4aa2bc99f371690fae2c46402ae98f3.setContent(html_295dc3a4dc13d3383f2ac59cfaef134e);
+            
+        
+
+        circle_marker_5c9f63b3d67655710cff986e7c67bb8e.bindPopup(popup_e4aa2bc99f371690fae2c46402ae98f3)
+        ;
+
+        
+    
+    
+            var circle_marker_6a8c41f7855b4155df3bba29a9bdbf88 = L.circleMarker(
+                [17.485000000000003, 78.5867],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_77e8a40f0576b020a40b413e8e246c82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89b8ede0a8ec35e8117a235e93e11d21 = $(`<div id="html_89b8ede0a8ec35e8117a235e93e11d21" style="width: 100.0%; height: 100.0%;">     <b>Hyper-Local Weather Risk</b><br>     Latitude: 17.4850<br>     Longitude: 78.5867<br>     Risk: MODERATE<br>     Probability: 63.01%     </div>`)[0];
+                popup_77e8a40f0576b020a40b413e8e246c82.setContent(html_89b8ede0a8ec35e8117a235e93e11d21);
+            
+        
+
+        circle_marker_6a8c41f7855b4155df3bba29a9bdbf88.bindPopup(popup_77e8a40f0576b020a40b413e8e246c82)
+        ;
+
+        
+    
+    
+            var marker_7b090e2fea9374d729101bc4fa3d1cd5 = L.marker(
+                [17.385, 78.4867],
+                {
+}
+            ).addTo(map_e57cb09ee376567cb638dc7abecc4061);
+        
+    
+        var popup_191435b2f42c16019825246288bf2a5d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86c252d8ed4f2e72e4a29ca2dde11b2e = $(`<div id="html_86c252d8ed4f2e72e4a29ca2dde11b2e" style="width: 100.0%; height: 100.0%;">Hyderabad Weather Monitoring Center</div>`)[0];
+                popup_191435b2f42c16019825246288bf2a5d.setContent(html_86c252d8ed4f2e72e4a29ca2dde11b2e);
+            
+        
+
+        marker_7b090e2fea9374d729101bc4fa3d1cd5.bindPopup(popup_191435b2f42c16019825246288bf2a5d)
+        ;
+
+        
+    
+</script>
+</html>

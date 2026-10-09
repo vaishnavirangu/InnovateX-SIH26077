@@ -1,0 +1,2814 @@
+/* ============================================================
+   GLOBAL RESET
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ============================================================
+   BODY
+   ============================================================ */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #1f2937;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.header {
+    background: #111827;
+    color: white;
+    padding: 25px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: #cbd5e1;
+}
+
+.status {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+
+/* ============================================================
+   MAIN CONTAINER
+   ============================================================ */
+
+.container {
+    width: 86%;
+    max-width: 1300px;
+    margin: 30px auto;
+}
+
+
+/* ============================================================
+   LOCATION CARD
+   ============================================================ */
+
+.location-card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.location-card h2 {
+    margin-bottom: 8px;
+}
+
+.location-card p {
+    color: #64748b;
+}
+
+
+/* ============================================================
+   MAIN RISK CARD
+   ============================================================ */
+
+.risk-card {
+    background: white;
+    border-radius: 14px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 35px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.risk-card h2 {
+    margin-bottom: 15px;
+}
+
+.risk-value {
+    font-size: 55px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.risk-level {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.risk-level.high {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.risk-level.moderate {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.risk-level.low {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.risk-card p {
+    color: #475569;
+}
+
+
+/* ============================================================
+   SECTION TITLE
+   ============================================================ */
+
+.section-title {
+    margin-bottom: 18px;
+}
+
+
+/* ============================================================
+   WEATHER GRID
+   ============================================================ */
+
+.weather-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(170px, 1fr)
+    );
+
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+.weather-card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    text-align: center;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.weather-card span {
+    font-size: 30px;
+}
+
+.weather-card h3 {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #64748b;
+}
+
+.weather-card strong {
+    font-size: 27px;
+}
+
+.weather-card small {
+    color: #64748b;
+}
+
+
+/* ============================================================
+   HYPER-LOCAL GRID SECTION
+   ============================================================ */
+
+.grid-section {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.grid-section > p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+
+/* ============================================================
+   25 RISK CARDS
+   ============================================================ */
+
+.grid-container {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 15px;
+
+    width: 100%;
+
+    margin-top: 20px;
+}
+
+.grid-point {
+    min-height: 120px;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    background: #f1f5f9;
+
+    color: #1e293b;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    border: 2px solid #e2e8f0;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.grid-point:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 6px 15px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ============================================================
+   GRID CARD TEXT
+   ============================================================ */
+
+.grid-number {
+    display: block;
+
+    font-size: 13px;
+
+    color: #64748b;
+
+    margin-bottom: 6px;
+}
+
+.grid-risk {
+    display: block;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    margin-bottom: 4px;
+}
+
+.grid-probability {
+    display: block;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    color: #334155;
+
+    margin-bottom: 5px;
+}
+
+.grid-location {
+    display: block;
+
+    font-size: 11px;
+
+    color: #64748b;
+}
+
+
+/* ============================================================
+   GRID RISK COLORS
+   ============================================================ */
+
+.grid-point.low {
+    background: #ecfdf5;
+    border: 2px solid #22c55e;
+}
+
+.grid-point.low .grid-risk {
+    color: #15803d;
+}
+
+
+.grid-point.medium {
+    background: #fffbeb;
+    border: 2px solid #f59e0b;
+}
+
+.grid-point.medium .grid-risk {
+    color: #d97706;
+}
+
+
+.grid-point.high {
+    background: #fef2f2;
+    border: 2px solid #ef4444;
+}
+
+.grid-point.high .grid-risk {
+    color: #dc2626;
+}
+
+
+.grid-point.unknown {
+    background: #f1f5f9;
+    border: 2px solid #94a3b8;
+}
+
+.grid-point.unknown .grid-risk {
+    color: #64748b;
+}
+
+
+/* ============================================================
+   HYPER-LOCAL RISK MAP SECTION
+   ============================================================ */
+
+.risk-map-section {
+    margin: 30px 0;
+
+    padding: 25px;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.risk-map-section h2 {
+    margin-bottom: 5px;
+}
+
+.section-description {
+    color: #666;
+
+    margin-bottom: 20px;
+}
+
+
+/* ============================================================
+   LEAFLET MAP
+   ============================================================ */
+
+#riskMap {
+    width: 100%;
+    height: 500px;
+
+    border-radius: 15px;
+
+    margin: 20px 0;
+
+    overflow: hidden;
+
+    border: 2px solid #e2e8f0;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ============================================================
+   LEAFLET MAP MUST HAVE HEIGHT
+   ============================================================ */
+
+.leaflet-container {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 15px;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+}
+
+
+/* ============================================================
+   MAP LEGEND
+   ============================================================ */
+
+.map-legend {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-top: 20px;
+
+    font-weight: bold;
+}
+
+.legend-dot {
+    display: inline-block;
+
+    width: 14px;
+    height: 14px;
+
+    border-radius: 50%;
+
+    margin-right: 5px;
+}
+
+.legend-dot.low {
+    background: #22c55e;
+}
+
+.legend-dot.medium {
+    background: #f59e0b;
+}
+
+.legend-dot.high {
+    background: #ef4444;
+}
+
+
+/* ============================================================
+   INFORMATION CARD
+   ============================================================ */
+
+.info-card {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 14px;
+
+    margin-bottom: 35px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+
+/* ============================================================
+   AI PIPELINE
+   ============================================================ */
+
+.pipeline {
+    margin-top: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+.pipeline div {
+    padding: 15px;
+
+    background: #f1f5f9;
+
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.pipeline span {
+    font-size: 24px;
+
+    font-weight: bold;
+}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    background: #111827;
+
+    color: #cbd5e1;
+}
+
+
+/* ============================================================
+   MOBILE RESPONSIVE
+   ============================================================ */
+
+@media (max-width: 700px) {
+
+    .header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 10px;
+    }
+
+    .grid-point {
+        min-height: 110px;
+    }
+
+    #riskMap {
+        height: 400px;
+    }
+
+    .map-legend {
+        gap: 12px;
+
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ============================================================
+   VERY SMALL SCREENS
+   ============================================================ */
+
+@media (max-width: 450px) {
+
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    #riskMap {
+        height: 350px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .risk-value {
+        font-size: 42px;
+    }
+}
+/* ============================================================
+   HYPER-LOCAL LIVE WEATHER
+============================================================ */
+
+.hyperlocal-section {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.section-title h2 {
+    margin-bottom: 8px;
+}
+
+.section-title p {
+    margin-top: 0;
+    color: #666;
+}
+
+
+/* ============================================================
+   LOCATION SELECTOR
+============================================================ */
+
+.location-selector-box {
+    margin: 20px 0;
+    padding: 18px;
+    border-radius: 12px;
+    background: #f5f7fa;
+}
+
+.location-selector-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#mainLocationSelector {
+    width: 100%;
+    max-width: 350px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+
+/* ============================================================
+   LOCAL AREA CARDS
+============================================================ */
+
+.local-areas-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 15px;
+
+    margin-top: 15px;
+}
+
+.local-weather-card {
+    padding: 18px;
+
+    border-radius: 12px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    line-height: 1.8;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.local-weather-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.10);
+}
+
+.local-area-name {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.local-weather-value {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+
+/* ============================================================
+   MAP
+============================================================ */
+
+.local-map-section {
+    margin-top: 30px;
+}
+
+.map-description {
+    color: #666;
+}
+
+.local-weather-map {
+    position: relative;
+
+    width: 100%;
+
+    height: 500px;
+
+    margin-top: 15px;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dbeafe,
+            #ecfeff
+        );
+
+    border: 1px solid #d1d5db;
+}
+
+
+/* ============================================================
+   MAP POINTS
+============================================================ */
+
+.local-map-point {
+    position: absolute;
+
+    width: 28px;
+    height: 28px;
+
+    border-radius: 50%;
+
+    background: #2563eb;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    border: 3px solid white;
+
+    box-shadow:
+        0 2px 8px
+        rgba(0, 0, 0, 0.25);
+
+    transform:
+        translate(-50%, -50%);
+
+    transition:
+        transform 0.2s ease;
+}
+
+.local-map-point:hover {
+    transform:
+        translate(-50%, -50%)
+        scale(1.3);
+
+    z-index: 100;
+}
+
+
+/* ============================================================
+   SELECTED LOCAL AREA DETAILS
+============================================================ */
+
+.local-area-details {
+    margin-top: 20px;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    line-height: 1.8;
+}
+
+.local-area-details h3 {
+    margin-top: 0;
+}
+
+
+/* ============================================================
+   MOBILE
+============================================================ */
+
+@media (max-width: 768px) {
+
+    .hyperlocal-section {
+        padding: 15px;
+    }
+
+    .local-weather-map {
+        height: 400px;
+    }
+
+    .local-areas-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+.local-weather-map {
+    width: 100%;
+    height: 500px;
+    min-height: 400px;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.local-area-details {
+    margin-top: 20px;
+}
+
+.local-area-detail-card {
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.detail-grid > div {
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.detail-grid strong {
+    display: block;
+    margin-top: 5px;
+}
+
+.detail-grid small {
+    display: block;
+    margin-top: 5px;
+}
+
+.coordinates {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+
+    .local-weather-map {
+        height: 400px;
+    }
+
+    .detail-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+/* =========================================================
+   AI RISK EXPLANATION
+   ========================================================= */
+
+.ai-explanation-card {
+    margin-top: 24px;
+    padding: 24px;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.ai-explanation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.ai-explanation-header h2 {
+    margin: 0;
+}
+
+.ai-explanation-header span {
+    font-size: 14px;
+    color: #666;
+}
+
+
+/* Risk summary */
+
+.ai-risk-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+    border-radius: 12px;
+    background: #f7f8fa;
+}
+
+.ai-risk-level {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ai-risk-level span {
+    font-size: 32px;
+}
+
+.ai-risk-level small,
+.ai-risk-probability small {
+    display: block;
+    color: #666;
+    font-size: 13px;
+}
+
+.ai-risk-level h3 {
+    margin: 4px 0 0;
+    font-size: 22px;
+}
+
+.ai-risk-probability {
+    text-align: right;
+}
+
+.ai-risk-probability strong {
+    display: block;
+    margin-top: 4px;
+    font-size: 28px;
+}
+
+
+/* Explanation */
+
+.ai-explanation-summary {
+    margin-top: 20px;
+}
+
+.ai-explanation-summary h3,
+.ai-risk-factors h3 {
+    margin-bottom: 10px;
+}
+
+.ai-explanation-summary p {
+    line-height: 1.6;
+    color: #444;
+}
+
+
+/* Risk factors */
+
+#aiRiskFactors {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+    gap: 12px;
+}
+
+.ai-factor {
+    padding: 15px;
+    border-radius: 12px;
+    background: #f7f8fa;
+    border-left: 4px solid #888;
+}
+
+.ai-factor-title {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-weight: 600;
+}
+
+.ai-factor-value {
+    margin-top: 6px;
+    font-size: 18px;
+}
+
+.ai-factor-reason {
+    margin-top: 8px;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.ai-factor-impact {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ai-factor-loading {
+    padding: 15px;
+    color: #777;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    .ai-risk-summary {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .ai-risk-probability {
+        text-align: left;
+    }
+
+    .ai-explanation-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+/* =========================================================
+   EARLY WARNING ALERT SYSTEM
+   ========================================================= */
+
+.early-warning-card {
+    margin: 25px 0;
+    padding: 24px;
+    border-radius: 18px;
+    background: var(--card-bg, #ffffff);
+    border: 2px solid #e5e7eb;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.early-warning-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.early-warning-header h2 {
+    margin: 0 0 5px 0;
+    font-size: 22px;
+}
+
+.early-warning-header span {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.warning-status-badge {
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px !important;
+    font-weight: 700;
+    color: white !important;
+    background: #6b7280;
+}
+
+.warning-main {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    border-radius: 14px;
+    background: #f8fafc;
+}
+
+.warning-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 32px;
+    background: #e5e7eb;
+    flex-shrink: 0;
+}
+
+.warning-content small {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.warning-content h3 {
+    margin: 4px 0 7px;
+    font-size: 25px;
+}
+
+.warning-content p {
+    margin: 0;
+    color: #4b5563;
+    line-height: 1.5;
+}
+
+.warning-details {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.warning-detail {
+    padding: 15px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+}
+
+.warning-detail span {
+    display: block;
+    color: #6b7280;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.warning-detail strong {
+    font-size: 18px;
+}
+
+.warning-action {
+    margin-top: 18px;
+    padding: 17px;
+    border-left: 5px solid #f59e0b;
+    border-radius: 10px;
+    background: #fffbeb;
+}
+
+.warning-action h3 {
+    margin: 0 0 7px;
+    font-size: 16px;
+}
+
+.warning-action p {
+    margin: 0;
+    line-height: 1.5;
+    color: #4b5563;
+}
+
+.warning-time {
+    display: flex;
+    justify-content: flex-end;
+    gap: 7px;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+
+/* HIGH RISK */
+
+.early-warning-card.warning-high {
+    border-color: #ef4444;
+}
+
+.early-warning-card.warning-high .warning-main {
+    background: #fef2f2;
+}
+
+.early-warning-card.warning-high .warning-icon {
+    background: #fee2e2;
+}
+
+.early-warning-card.warning-high .warning-status-badge {
+    background: #dc2626;
+}
+
+.early-warning-card.warning-high .warning-action {
+    border-left-color: #dc2626;
+    background: #fef2f2;
+}
+
+
+/* MODERATE RISK */
+
+.early-warning-card.warning-moderate {
+    border-color: #f59e0b;
+}
+
+.early-warning-card.warning-moderate .warning-main {
+    background: #fffbeb;
+}
+
+.early-warning-card.warning-moderate .warning-icon {
+    background: #fef3c7;
+}
+
+.early-warning-card.warning-moderate .warning-status-badge {
+    background: #d97706;
+}
+
+.early-warning-card.warning-moderate .warning-action {
+    border-left-color: #d97706;
+    background: #fffbeb;
+}
+
+
+/* LOW RISK */
+
+.early-warning-card.warning-low {
+    border-color: #22c55e;
+}
+
+.early-warning-card.warning-low .warning-main {
+    background: #f0fdf4;
+}
+
+.early-warning-card.warning-low .warning-icon {
+    background: #dcfce7;
+}
+
+.early-warning-card.warning-low .warning-status-badge {
+    background: #16a34a;
+}
+
+.early-warning-card.warning-low .warning-action {
+    border-left-color: #16a34a;
+    background: #f0fdf4;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .early-warning-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .warning-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .warning-main {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .warning-details {
+        grid-template-columns: 1fr;
+    }
+
+    .warning-content h3 {
+        font-size: 21px;
+    }
+}
+/* =========================================================
+   WEATHER & RISK ANALYTICS
+   ========================================================= */
+
+.weather-analytics-card {
+    margin: 25px 0;
+    padding: 24px;
+    border-radius: 18px;
+    background: var(--card-bg, #ffffff);
+    border: 2px solid #e5e7eb;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.analytics-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.analytics-header h2 {
+    margin: 0 0 5px;
+    font-size: 22px;
+}
+
+.analytics-header span {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.analytics-live-badge {
+    padding: 7px 14px;
+    border-radius: 20px;
+    background: #dcfce7;
+    color: #15803d !important;
+    font-size: 11px !important;
+    font-weight: 700;
+}
+
+
+/* SUMMARY */
+
+.analytics-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.analytics-stat {
+    padding: 17px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+}
+
+.analytics-stat span {
+    display: block;
+    color: #6b7280;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.analytics-stat strong {
+    font-size: 21px;
+}
+
+
+/* CHART GRID */
+
+.analytics-chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.analytics-chart-card {
+    padding: 18px;
+    border-radius: 14px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+}
+
+.chart-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.chart-title h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.chart-title span {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.chart-container {
+    position: relative;
+    height: 240px;
+}
+
+
+/* RISK TREND */
+
+.risk-trend-card {
+    margin-top: 18px;
+    padding: 20px;
+    border-radius: 14px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+}
+
+.risk-probability-display {
+    margin-top: 15px;
+}
+
+.risk-probability-value {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.risk-probability-value strong {
+    font-size: 32px;
+}
+
+.risk-probability-value span {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.risk-probability-bar {
+    width: 100%;
+    height: 14px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #e5e7eb;
+}
+
+.risk-probability-fill {
+    width: 0%;
+    height: 100%;
+    min-width: 4px;
+    border-radius: 10px;
+    background: #ef4444;
+    transition: width 0.6s ease;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .analytics-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .analytics-chart-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .analytics-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+/* =========================================================
+   HYPER-LOCAL RISK INTELLIGENCE
+   ========================================================= */
+
+.hyperlocal-intelligence-card {
+    margin: 25px 0;
+    padding: 24px;
+    border-radius: 18px;
+    background: var(--card-bg, #ffffff);
+    border: 2px solid #e5e7eb;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.hyperlocal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.hyperlocal-header h2 {
+    margin: 0 0 5px;
+    font-size: 22px;
+}
+
+.hyperlocal-header span {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.hyperlocal-live-badge {
+    padding: 7px 14px;
+    border-radius: 20px;
+    background: #dbeafe;
+    color: #1d4ed8 !important;
+    font-size: 11px !important;
+    font-weight: 700;
+}
+
+
+/* RISK SUMMARY */
+
+.hyperlocal-risk-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.hyperlocal-risk-box {
+    padding: 20px;
+    border-radius: 14px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+}
+
+.hyperlocal-risk-box span {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.hyperlocal-risk-box strong {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 3px;
+}
+
+.hyperlocal-risk-box small {
+    color: #6b7280;
+}
+
+.hyperlocal-risk-box.high {
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.hyperlocal-risk-box.moderate {
+    background: #fffbeb;
+    border-color: #fde68a;
+}
+
+.hyperlocal-risk-box.low {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+
+/* MOST AFFECTED */
+
+.most-affected-area {
+    padding: 20px;
+    border-radius: 14px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+}
+
+.affected-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.affected-header h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+#affectedRiskBadge {
+    padding: 6px 12px;
+    border-radius: 15px;
+    background: #fee2e2;
+    color: #b91c1c;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.affected-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.affected-location,
+.affected-probability {
+    padding: 15px;
+    border-radius: 10px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+}
+
+.affected-location span,
+.affected-probability span {
+    display: block;
+    color: #6b7280;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+.affected-location strong {
+    font-size: 19px;
+}
+
+.affected-probability strong {
+    font-size: 24px;
+}
+
+
+/* ATTENTION AREAS */
+
+.attention-areas {
+    margin-top: 20px;
+}
+
+.attention-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 13px;
+}
+
+.attention-header h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.attention-header span {
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.attention-areas-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.attention-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 15px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+}
+
+.attention-area-name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.attention-area-risk {
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.attention-area.high .attention-area-risk {
+    color: #dc2626;
+}
+
+.attention-area.moderate .attention-area-risk {
+    color: #d97706;
+}
+
+.attention-area.low .attention-area-risk {
+    color: #16a34a;
+}
+
+.attention-loading {
+    grid-column: 1 / -1;
+    padding: 20px;
+    text-align: center;
+    color: #6b7280;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .hyperlocal-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hyperlocal-risk-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .affected-content {
+        grid-template-columns: 1fr;
+    }
+
+    .attention-areas-list {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================================================
+   ALERT HISTORY & NOTIFICATIONS
+   ========================================================= */
+
+.alert-history-card {
+    margin-top: 30px;
+    padding: 24px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Header */
+
+.alert-history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.alert-history-header h2 {
+    margin: 0 0 5px 0;
+    font-size: 22px;
+}
+
+.alert-history-header span {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.alert-live-badge {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #ecfdf5;
+    color: #047857 !important;
+    font-size: 12px !important;
+    font-weight: 700;
+}
+
+
+/* Summary */
+
+.alert-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.alert-summary-box {
+    padding: 18px;
+    border-radius: 14px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+}
+
+.alert-summary-box span {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.alert-summary-box strong {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 4px;
+}
+
+.alert-summary-box small {
+    color: #6b7280;
+}
+
+.alert-summary-box.active {
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.alert-summary-box.monitoring {
+    background: #fff7ed;
+    border-color: #fed7aa;
+}
+
+.alert-summary-box.normal {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+
+/* Current Alert */
+
+.current-alert-box {
+    padding: 20px;
+    border-radius: 16px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 25px;
+}
+
+.current-alert-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.current-alert-header h3 {
+    margin: 0 0 5px 0;
+}
+
+.current-alert-header span {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.current-alert-status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #e5e7eb;
+    color: #374151 !important;
+    font-size: 11px !important;
+    font-weight: 700;
+}
+
+
+.current-alert-content {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 18px;
+    align-items: center;
+}
+
+.current-alert-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f3f4f6;
+    font-size: 28px;
+}
+
+.current-alert-message small {
+    color: #6b7280;
+}
+
+.current-alert-message h3 {
+    margin: 4px 0;
+    font-size: 22px;
+}
+
+.current-alert-message p {
+    margin: 0;
+    color: #4b5563;
+}
+
+.current-alert-probability {
+    text-align: right;
+}
+
+.current-alert-probability small {
+    display: block;
+    color: #6b7280;
+}
+
+.current-alert-probability strong {
+    font-size: 28px;
+}
+
+
+.current-alert-time {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 13px;
+}
+
+.current-alert-time span {
+    color: #6b7280;
+}
+
+
+/* History */
+
+.alert-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.alert-list-header h3 {
+    margin: 0;
+}
+
+.alert-list-header span {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+
+.alert-history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.alert-history-item {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    gap: 15px;
+    align-items: center;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+}
+
+
+.alert-history-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+
+.alert-history-info strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.alert-history-info span {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+
+.alert-history-risk {
+    font-weight: 700;
+    font-size: 13px;
+}
+
+
+.alert-history-probability {
+    font-weight: 700;
+}
+
+
+.alert-history-high {
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.alert-history-high .alert-history-icon {
+    background: #fee2e2;
+}
+
+
+.alert-history-moderate {
+    background: #fff7ed;
+    border-color: #fed7aa;
+}
+
+.alert-history-moderate .alert-history-icon {
+    background: #ffedd5;
+}
+
+
+.alert-history-low {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.alert-history-low .alert-history-icon {
+    background: #dcfce7;
+}
+
+
+.alert-history-loading {
+    text-align: center;
+    padding: 25px;
+    color: #6b7280;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .alert-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .current-alert-content {
+        grid-template-columns: auto 1fr;
+    }
+
+    .current-alert-probability {
+        grid-column: 2;
+        text-align: left;
+    }
+
+    .alert-history-item {
+        grid-template-columns: auto 1fr;
+    }
+
+    .alert-history-risk,
+    .alert-history-probability {
+        grid-column: 2;
+    }
+
+    .alert-history-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+/* ================= REAL-TIME ALERT NOTIFICATION ================= */
+
+.realtime-alert-notification {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    width: 380px;
+    max-width: calc(100vw - 40px);
+
+    display: none;
+    align-items: center;
+    gap: 15px;
+
+    padding: 18px 20px;
+
+    background: #ffffff;
+    border-radius: 14px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+
+    z-index: 9999;
+
+    border-left: 6px solid #ef4444;
+
+    animation: realtimeAlertSlideIn 0.4s ease;
+}
+
+.realtime-alert-icon {
+    font-size: 32px;
+    flex-shrink: 0;
+}
+
+.realtime-alert-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.realtime-alert-content strong {
+    font-size: 17px;
+}
+
+.realtime-alert-content span {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.realtime-alert-close {
+    border: none;
+    background: transparent;
+
+    font-size: 26px;
+    cursor: pointer;
+
+    padding: 2px 6px;
+}
+
+.realtime-alert-notification.high {
+    border-left-color: #ef4444;
+}
+
+.realtime-alert-notification.moderate {
+    border-left-color: #f59e0b;
+}
+
+.realtime-alert-notification.low {
+    border-left-color: #22c55e;
+}
+
+@keyframes realtimeAlertSlideIn {
+
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .realtime-alert-notification {
+        top: 15px;
+        right: 15px;
+        width: auto;
+        left: 15px;
+    }
+
+}
+/* =========================================================
+   DASHBOARD SUMMARY & STATISTICS
+   ========================================================= */
+
+.dashboard-summary-card {
+    margin: 30px 0;
+    padding: 25px;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.08);
+
+    border: 1px solid #e5e7eb;
+}
+
+
+.dashboard-summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 22px;
+}
+
+
+.dashboard-summary-header h2 {
+    margin: 0;
+
+    font-size: 24px;
+}
+
+
+.dashboard-summary-header span {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #6b7280;
+
+    font-size: 14px;
+}
+
+
+.summary-live-badge {
+    display: inline-block !important;
+
+    padding: 7px 12px;
+
+    background: #dcfce7;
+
+    color: #166534 !important;
+
+    border-radius: 20px;
+
+    font-size: 12px !important;
+
+    font-weight: 700;
+}
+
+
+/* Risk count cards */
+
+.summary-risk-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+
+.summary-risk-box {
+    padding: 20px;
+
+    border-radius: 14px;
+
+    text-align: center;
+
+    border: 1px solid #e5e7eb;
+}
+
+
+.summary-risk-box span {
+    display: block;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+
+.summary-risk-box strong {
+    display: block;
+
+    font-size: 32px;
+
+    margin-bottom: 5px;
+}
+
+
+.summary-risk-box small {
+    color: #6b7280;
+
+    font-size: 13px;
+}
+
+
+.summary-risk-box.high {
+    background: #fef2f2;
+
+    border-color: #fecaca;
+}
+
+
+.summary-risk-box.moderate {
+    background: #fff7ed;
+
+    border-color: #fed7aa;
+}
+
+
+.summary-risk-box.low {
+    background: #f0fdf4;
+
+    border-color: #bbf7d0;
+}
+
+
+.summary-risk-box.total {
+    background: #eff6ff;
+
+    border-color: #bfdbfe;
+}
+
+
+/* Most affected area */
+
+.summary-affected-area {
+    padding: 20px;
+
+    margin-bottom: 18px;
+
+    border-radius: 14px;
+
+    background: #f9fafb;
+
+    border: 1px solid #e5e7eb;
+}
+
+
+.summary-affected-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+}
+
+
+.summary-affected-header h3 {
+    margin: 0;
+
+    font-size: 18px;
+}
+
+
+#summaryAffectedRisk {
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    background: #fee2e2;
+
+    color: #991b1b;
+}
+
+
+.summary-affected-content {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 20px;
+}
+
+
+.summary-affected-content small {
+    display: block;
+
+    color: #6b7280;
+
+    margin-bottom: 6px;
+}
+
+
+.summary-affected-content strong {
+    display: block;
+
+    font-size: 20px;
+}
+
+
+/* AI Assessment */
+
+.summary-ai-assessment {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 20px;
+
+    border-radius: 14px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+}
+
+
+.summary-ai-icon {
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eff6ff;
+
+    font-size: 28px;
+
+    flex-shrink: 0;
+}
+
+
+.summary-ai-assessment small {
+    color: #6b7280;
+}
+
+
+.summary-ai-assessment h3 {
+    margin: 4px 0;
+
+    font-size: 22px;
+}
+
+
+.summary-ai-assessment p {
+    margin: 0;
+
+    color: #6b7280;
+
+    line-height: 1.5;
+}
+
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .summary-risk-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .dashboard-summary-card {
+        padding: 18px;
+    }
+
+
+    .dashboard-summary-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 12px;
+    }
+
+
+    .summary-risk-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .summary-affected-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* =========================================================
+   AI MODEL INTELLIGENCE
+   ========================================================= */
+
+.ai-model-card {
+    margin: 30px 0;
+    padding: 25px;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Header */
+
+.ai-model-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+
+.ai-model-header h2 {
+    margin: 0;
+
+    font-size: 24px;
+}
+
+
+.ai-model-header span {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #6b7280;
+
+    font-size: 14px;
+}
+
+
+.model-live-badge {
+    display: inline-block !important;
+
+    padding: 7px 13px;
+
+    background: #dcfce7;
+
+    color: #166534 !important;
+
+    border-radius: 20px;
+
+    font-size: 12px !important;
+
+    font-weight: 700;
+}
+
+
+/* Model statistics */
+
+.model-stats-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 28px;
+}
+
+
+.model-stat-box {
+    padding: 20px;
+
+    text-align: center;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 14px;
+}
+
+
+.model-stat-box span {
+    display: block;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    color: #64748b;
+
+    margin-bottom: 10px;
+}
+
+
+.model-stat-box strong {
+    display: block;
+
+    font-size: 22px;
+
+    margin-bottom: 5px;
+}
+
+
+.model-stat-box small {
+    color: #64748b;
+
+    font-size: 12px;
+}
+
+
+/* Risk categories */
+
+.model-risk-section {
+    margin-top: 25px;
+}
+
+
+.model-risk-section h3 {
+    margin-bottom: 15px;
+}
+
+
+.model-risk-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+
+.model-risk-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 18px;
+
+    border-radius: 14px;
+
+    border: 1px solid #e5e7eb;
+}
+
+
+.model-risk-item > span {
+    font-size: 25px;
+}
+
+
+.model-risk-item strong {
+    display: block;
+
+    font-size: 16px;
+}
+
+
+.model-risk-item small {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #64748b;
+}
+
+
+.model-risk-item.high {
+    background: #fef2f2;
+
+    border-color: #fecaca;
+}
+
+
+.model-risk-item.moderate {
+    background: #fff7ed;
+
+    border-color: #fed7aa;
+}
+
+
+.model-risk-item.low {
+    background: #f0fdf4;
+
+    border-color: #bbf7d0;
+}
+
+
+/* Prediction pipeline */
+
+.model-pipeline-section {
+    margin-top: 30px;
+}
+
+
+.model-pipeline-section h3 {
+    margin-bottom: 18px;
+}
+
+
+.model-pipeline {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding: 20px;
+
+    background: #f8fafc;
+
+    border-radius: 15px;
+
+    overflow-x: auto;
+}
+
+
+.model-pipeline-step {
+    min-width: 130px;
+
+    text-align: center;
+
+    padding: 12px;
+}
+
+
+.pipeline-icon {
+    width: 50px;
+
+    height: 50px;
+
+    margin: 0 auto 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eff6ff;
+
+    font-size: 23px;
+}
+
+
+.model-pipeline-step strong {
+    display: block;
+
+    font-size: 13px;
+}
+
+
+.model-pipeline-step small {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #64748b;
+
+    font-size: 11px;
+}
+
+
+.pipeline-arrow {
+    font-size: 25px;
+
+    color: #64748b;
+
+    flex-shrink: 0;
+}
+
+
+/* Important factors */
+
+.model-factors-section {
+    margin-top: 30px;
+}
+
+
+.model-factors-section h3 {
+    margin-bottom: 15px;
+}
+
+
+.model-factor-list {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+}
+
+
+.model-factor {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 14px 16px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 12px;
+}
+
+
+.model-factor span {
+    font-size: 20px;
+}
+
+
+.model-factor strong {
+    font-size: 13px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+
+    .model-stats-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .model-risk-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+    .model-factor-list {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .ai-model-card {
+        padding: 18px;
+    }
+
+
+    .ai-model-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 12px;
+    }
+
+
+    .model-stats-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .model-factor-list {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .model-pipeline {
+        justify-content: flex-start;
+    }
+
+}
